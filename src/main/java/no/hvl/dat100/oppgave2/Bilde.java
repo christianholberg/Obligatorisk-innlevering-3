@@ -2,30 +2,43 @@ package no.hvl.dat100.oppgave2;
 
 import no.hvl.dat100.common.TODO;
 
-public class Bilde extends Tekst {
+import static no.hvl.dat100.oppgave5.LesBlogg.BILDE;
 
-	// TODO - objekt variable
+public class Bilde extends Tekst {
+    private String url;
+
+
 	
 	public Bilde(int id, String bruker, String dato, String tekst, String url) {
-		throw new UnsupportedOperationException(TODO.constructor("Bilde"));
+		super(id, bruker, dato, tekst);
+        this.url = url;
 	}
 
 	public Bilde(int id, String bruker, String dato, int likes, String tekst, String url) {
-		throw new UnsupportedOperationException(TODO.constructor("Bilde"));
+		super(id, bruker, dato, likes, tekst);
+        this.url = url;
+
 	}
 	
 	public String getUrl() {
-		throw new UnsupportedOperationException(TODO.method());
+		return this.url;
 
 	}
 
 	public void setUrl(String url) {
-		throw new UnsupportedOperationException(TODO.method());
-	}
+        this.url = url;
+    }
+
 
 	@Override
 	public String toString() {
-		throw new UnsupportedOperationException(TODO.method ());
+		return BILDE + "\n" +
+               getId() + "\n" +
+               getBruker() + "\n" +
+               getDato() + "\n" +
+               getLikes() + "\n" +
+               getTekst() + "\n" +
+               url + "\n";
 
 	}
 
